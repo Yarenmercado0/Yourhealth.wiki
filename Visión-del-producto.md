@@ -1,0 +1,1 @@
+Orientar a los ciudadanos de Medellín por medio de la inteligencia artificial, con la que este podrá tener conversaciones, realizar test, encuestas y obtener diariamente información sobre distintos tipos de enfermedades, como prevenirlas y tratarlas.
