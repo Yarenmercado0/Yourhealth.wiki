@@ -1,0 +1,1 @@
+![Cuadro Lógico](https://i.postimg.cc/6QYjBhS2/Cuadro-L-gico.jpg)
