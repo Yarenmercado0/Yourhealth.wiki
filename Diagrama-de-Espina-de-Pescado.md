@@ -1,1 +1,1 @@
-.
+![Diagrama Espina de Pescado](https://i.postimg.cc/qRL6TznX/Violeta-Verde-Cola-de-Pescado-Organizador-Gr-fico.jpg).
